@@ -4,7 +4,7 @@ title: Akard อากาศ · ช่วยเหลือ / Support
 
 # Akard อากาศ · ช่วยเหลือ / Support
 
-ติดต่อ / Contact: [เปิด issue บน GitHub](https://gh.ali360.cloudns.ch/NongKenKhung/akard-support/issues) (ตอบภายใน 2–3 วันทำการ / reply within 2–3 working days)
+ติดต่อ / Contact: [เปิด issue บน GitHub](https://github.com/NongKenKhung/akard-support/issues) (ตอบภายใน 2–3 วันทำการ / reply within 2–3 working days)
 
 **การเตือนฝนไม่ขึ้น**
 การเตือนฝนและฝุ่นทำงานขณะเปิดแอปอยู่ ตรวจว่าเปิดการแจ้งเตือนของ Akard ในตั้งค่า iPhone แล้ว และลองกด "ส่งการแจ้งเตือนทดสอบ" ที่ เมนู → ตั้งค่า หน่วยวัด และธีม → การแจ้งเตือน

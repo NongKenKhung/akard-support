@@ -6,7 +6,7 @@ permalink: /privacy/
 # นโยบายความเป็นส่วนตัวของ Akard อากาศ
 
 มีผลตั้งแต่ 1 ธันวาคม 2569
-ผู้พัฒนา: ทีมพัฒนา Akard อากาศ · ติดต่อ: [GitHub Issues](https://gh.ali360.cloudns.ch/NongKenKhung/akard-support/issues)
+ผู้พัฒนา: ทีมพัฒนา Akard อากาศ · ติดต่อ: [GitHub Issues](https://github.com/NongKenKhung/akard-support/issues)
 
 ## สรุปสั้น ๆ
 - ไม่ต้องสมัครหรือเข้าสู่ระบบ แอปไม่มีบัญชีออนไลน์
@@ -44,7 +44,7 @@ permalink: /privacy/
 แอปเหมาะกับทุกวัย และไม่เก็บข้อมูลส่วนบุคคลของผู้ใช้คนใด รวมถึงเด็ก
 
 ## สิทธิของคุณ
-ข้อมูลของคุณอยู่ในเครื่องของคุณ คุณจึงดู แก้ไข และลบได้เองทั้งหมด เราไม่มีข้อมูลส่วนบุคคลของคุณที่จะเปิดให้ดูหรือลบให้ หากมีคำถามตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 ติดต่อ [GitHub Issues](https://gh.ali360.cloudns.ch/NongKenKhung/akard-support/issues)
+ข้อมูลของคุณอยู่ในเครื่องของคุณ คุณจึงดู แก้ไข และลบได้เองทั้งหมด เราไม่มีข้อมูลส่วนบุคคลของคุณที่จะเปิดให้ดูหรือลบให้ หากมีคำถามตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 ติดต่อ [GitHub Issues](https://github.com/NongKenKhung/akard-support/issues)
 
 ## การเปลี่ยนแปลง
 ถ้าเวอร์ชันต่อไปมีการเข้าสู่ระบบ (เช่น Sign in with Apple) หรือเก็บข้อมูลมากขึ้น เราจะแก้นโยบายนี้ก่อนปล่อยเวอร์ชันนั้น และบอกในแอป
@@ -54,7 +54,7 @@ permalink: /privacy/
 # Akard Privacy Policy
 
 Effective 1 December 2026
-Developer: the Akard developers · Contact: [GitHub Issues](https://gh.ali360.cloudns.ch/NongKenKhung/akard-support/issues)
+Developer: the Akard developers · Contact: [GitHub Issues](https://github.com/NongKenKhung/akard-support/issues)
 
 ## In short
 - No sign-up or sign-in: the app has no online accounts.
@@ -92,7 +92,7 @@ We do not sell or share your data, use it for advertising, or track you across a
 The app is suitable for all ages and collects no personal data from anyone, children included.
 
 ## Your rights
-Your data is on your device, so you can see, change and delete all of it yourself. We hold no personal data about you to show or delete. For questions, including under Thailand's Personal Data Protection Act B.E. 2562 (2019), contact [GitHub Issues](https://gh.ali360.cloudns.ch/NongKenKhung/akard-support/issues).
+Your data is on your device, so you can see, change and delete all of it yourself. We hold no personal data about you to show or delete. For questions, including under Thailand's Personal Data Protection Act B.E. 2562 (2019), contact [GitHub Issues](https://github.com/NongKenKhung/akard-support/issues).
 
 ## Changes
 If a later version adds sign-in (such as Sign in with Apple) or collects more data, we will update this policy before that version is released and say so in the app.
